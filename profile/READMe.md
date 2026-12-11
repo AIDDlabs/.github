@@ -7,7 +7,7 @@ Guides, tools, and project starters for AI-driven software development. Use them
 ## Projects
 
 - **[AIDDbook](https://aiddlabs.github.io/AIDDbook/)** — Learn how to plan, deliver, and verify a change with AI agents.
-- **[AIDDbrain](https://github.com/AIDDlabs/AIDDbrain)** — Maintain a project wiki that people and agents can consult.
+- **[AIDDbrain](https://aiddlabs.github.io/AIDDbrain)** — Maintain a project wiki that people and agents can consult.
 - **[AIDDbot](https://aiddbot.com)** — Give a coding agent skills for design, implementation, and verification.
 - **AIDDbase** *(planned)* — Start a project with the documents and conventions needed to use AIDD.
 
