@@ -1,21 +1,25 @@
-# AIDDbot
+# AIDDlabs
 
-Hi, this `AIDDbot` organization at GitHub. Here are the main repositories:
+Guides, tools, and project starters for AI-driven software development. Use them to share project context with AI agents, manage changes, and verify the results.
 
-## 🤖 Go to [the AIDDbot Repo](https://github.com/AIDDbot/AIDDbot)
-### 🏗️ Start with [the CLI archetype Repo](https://github.com/AIDDbot//archetype-cli)
-### 🏗️ Or [the fullstack web archetype Repo](https://github.com/AIDDbot//archetype-web)
+**Start with [AIDDbook](https://aiddlabs.github.io/AIDDbook/)**, the interactive guide to the AIDD framework.
 
-## Agents and archetypes to help you with AI-Driven Development
-> _Code smarter, not harder with AI._
+## Projects
 
----
+- **[AIDDbook](https://aiddlabs.github.io/AIDDbook/)** — Learn how to plan, deliver, and verify a change with AI agents.
+- **[AIDDbrain](https://github.com/AIDDlabs/AIDDbrain)** — Maintain a project wiki that people and agents can consult.
+- **[AIDDbot](https://aiddbot.com)** — Give a coding agent skills for design, implementation, and verification.
+- **AIDDbase** *(planned)* — Start a project with the documents and conventions needed to use AIDD.
 
-- **Author**: [Alberto Basalo](https://albertobasalo.dev)
-- **Socials**:
-  - [X](https://x.com/albertobasalo)
-  - [LinkedIn](https://www.linkedin.com/in/albertobasalo/)
-  - [GitHub](https://github.com/albertobasalo)
-- **Cursos en Español**: [AI code Academy](https://aicode.academy)
-- **AIDDbot.com**: [AIDDbot.com](https://aiddbot.com)
-- **The main Repository for AIDDBot**: [AIDDbot](https://github.com/AIDDbot/AIDDbot)
+## Project starters and examples
+
+- **[Archetype Builder](https://github.com/AIDDlabs/archetype-builder)** — Create a project from a reusable archetype.
+- **[Web Archetype](https://github.com/AIDDlabs/archetype-web)** — Start a full-stack web application.
+- **[CLI Archetype](https://github.com/AIDDlabs/archetype-cli)** — Start a command-line application.
+- **[Domain Samples](https://github.com/AIDDlabs/domain-samples)** — Find example business domains for demos and practice.
+
+## About
+
+Created by [Alberto Basalo](https://albertobasalo.dev). Find him on [GitHub](https://github.com/albertobasalo), [LinkedIn](https://www.linkedin.com/in/albertobasalo/), and [X](https://x.com/albertobasalo).
+
+Cursos en español en [AI Code Academy](https://aicode.academy).
